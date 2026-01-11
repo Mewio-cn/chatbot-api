@@ -1,0 +1,5 @@
+spring:
+  config:
+    name: chatbot-api-app
+  profiles:
+    active: dev
